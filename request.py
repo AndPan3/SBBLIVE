@@ -34,11 +34,11 @@ def transportation_update():
     def _extract_data(stop, data):
         return stop[data]
         return data # I just realised I made this with no reason but its too late
-    name1 = _extract_data(stop1, "name")
-    name2 = _extract_data(stop2, "name")
-    name3 = _extract_data(stop3, "name")
-    name4 = _extract_data(stop4, "name")
-    name5 = _extract_data(stop5, "name")
+    name1 = _extract_data(stop1, "category") + " " + str(_extract_data(stop1, "number"))
+    name2 = _extract_data(stop2, "category") + " " + str(_extract_data(stop2, "number"))
+    name3 = _extract_data(stop3, "category") + " " + str(_extract_data(stop3, "number"))
+    name4 = _extract_data(stop4, "category") + " " + str(_extract_data(stop4, "number"))
+    name5 = _extract_data(stop5, "category") + " " + str(_extract_data(stop5, "number"))
 
     cat_code1 = _extract_data(stop1, "categoryCode")
     cat_code2 = _extract_data(stop2, "categoryCode")
