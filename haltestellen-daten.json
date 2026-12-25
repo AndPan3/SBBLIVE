@@ -1,0 +1,35 @@
+{
+    "location": {
+        "location": "strengelbach"
+    },
+    "stop1": {
+        "name": "060001",
+        "cat-code": "6",
+        "dest": "Vordemwald, Pflegeheim Sennhof",
+        "dep": "1798261740"
+    },
+    "stop2": {
+        "name": "060002",
+        "cat-code": "6",
+        "dest": "Zofingen, Bahnhof",
+        "dep": "1798262160"
+    },
+    "stop3": {
+        "name": "060003",
+        "cat-code": "6",
+        "dest": "Rothrist, Bahnhof",
+        "dep": "1798263540"
+    },
+    "stop4": {
+        "name": "060004",
+        "cat-code": "6",
+        "dest": "Zofingen, Bahnhof",
+        "dep": "1798263960"
+    },
+    "stop5": {
+        "name": "060005",
+        "cat-code": "6",
+        "dest": "Vordemwald, Pflegeheim Sennhof",
+        "dep": "1798265340"
+    }
+}
